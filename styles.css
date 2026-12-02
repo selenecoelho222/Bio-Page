@@ -60,11 +60,12 @@ h2 { font-size: clamp(2.35rem, 4vw, 3.8rem); line-height: 1.1; }
 .faq-item { padding-block: 20px; border-bottom: 1px solid var(--line); }
 .faq-item dt { font-weight: 600; }
 .faq-item dd { margin: 6px 0 0; color: var(--muted); }
-.private-access { border-top: 1px solid var(--line); background: var(--white); }
+.private-access { border-top: 1px solid #3e463f; background: linear-gradient(135deg, #1d2420, #121816); color: #f6f4ee; }
 .private-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 5vw, 64px); }
-.private-description { margin-top: 18px; max-width: 610px; color: var(--muted); line-height: 1.75; }
-.private-button { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; padding: 14px 24px; border: 1px solid var(--olive); border-radius: 4px; background: var(--olive); color: var(--white); font-weight: 600; font-size: .94rem; text-decoration: none; text-align: center; }
-.private-button:hover { background: var(--ink); border-color: var(--ink); color: var(--white); }
+.private-description { margin-top: 18px; max-width: 610px; color: #d3d9d1; line-height: 1.75; }
+.private-button { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; padding: 18px 30px; border: 1px solid #e6d9bf; border-radius: 4px; background: #e6d9bf; color: #212823; font-weight: 650; font-size: 1rem; text-decoration: none; text-align: center; }
+.private-button:hover { background: #f6f4ee; border-color: #f6f4ee; color: #212823; }
+.private-button:focus-visible { outline-color: #f6f4ee; }
 .private-new-tab { font-size: .8rem; font-weight: 400; }
 .site-footer { border-top: 1px solid var(--line); background: var(--sage); }
 .footer-inner { min-height: 100px; }
